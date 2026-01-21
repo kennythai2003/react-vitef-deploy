@@ -20,7 +20,7 @@ import aboutMeIcon from "./assets/kennycropped.png";
 import clubsIcon from "./assets/notebook.png";
 
 function App() {
-  const [openApp, setOpenApp] = useState("Intro");
+  const [openApp, setOpenApp] = useState(null);
   const elementRef = useRef(null);
 
   const handleIconClick = (appName) => {
