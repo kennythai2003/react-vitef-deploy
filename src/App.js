@@ -21,6 +21,7 @@ import clubsIcon from "./assets/notebook.png";
 
 function App() {
   const [openApp, setOpenApp] = useState(null);
+  const [isScreenTooSmall, setIsScreenTooSmall] = useState(false);
   const elementRef = useRef(null);
 
   const handleIconClick = (appName) => {
@@ -30,6 +31,17 @@ function App() {
   const closeApp = () => {
     setOpenApp(null);
   };
+
+  useEffect(() => {
+    const checkScreenSize = () => {
+      setIsScreenTooSmall(window.innerWidth < 1080 || window.innerHeight < 720);
+    };
+
+    checkScreenSize();
+    window.addEventListener("resize", checkScreenSize);
+
+    return () => window.removeEventListener("resize", checkScreenSize);
+  }, []);
 
   useEffect(() => {
     const element = elementRef.current;
@@ -91,14 +103,14 @@ function App() {
             onClick={() => handleIconClick("Education")}
           />
           <DesktopIcon
-            iconSrc={contactIcon}
-            label="Contact"
-            onClick={() => handleIconClick("Email")}
-          />
-          <DesktopIcon
             iconSrc={clubsIcon}
             label="Clubs"
             onClick={() => handleIconClick("Clubs")}
+          />
+          <DesktopIcon
+            iconSrc={contactIcon}
+            label="Contact"
+            onClick={() => handleIconClick("Email")}
           />
         </div>
       </div>
@@ -185,6 +197,17 @@ function App() {
         noScroll={true}
       >
         <TomNookApp />
+      </AppWindow>
+
+      <AppWindow
+        isOpen={isScreenTooSmall}
+        onClose={() => {}}
+        title=""
+        width={600}
+        height={400}
+        noScroll={true}
+      >
+        <TomNookApp message="Hm? Tom Nook here. This screen size isn't supported yet, yes yes. Switch to desktop for the full experience!" />
       </AppWindow>
     </>
   );
