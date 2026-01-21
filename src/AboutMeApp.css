@@ -1,0 +1,466 @@
+@import './fonts.css';
+
+.about-me-app {
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #dcdce7;
+  padding: 40px;
+  position: relative;
+  overflow: hidden;
+  font-family: 'Animal Crossing', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+}
+
+/* Scrapbook Page Layout */
+.scrapbook-page {
+  display: flex;
+  gap: 40px;
+  max-width: 1100px;
+  width: 100%;
+  background: rgba(255, 255, 255, 0.8);
+  padding: 50px;
+  border-radius: 20px;
+  box-shadow: 0 10px 40px rgba(45, 74, 94, 0.15);
+  border: 3px solid #5a7a8f;
+  position: relative;
+  animation: fadeIn 0.8s ease-out;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Photo Section */
+.photo-section {
+  flex-shrink: 0;
+  width: 320px;
+  position: relative;
+  animation: slideInLeft 0.8s ease-out;
+}
+
+@keyframes slideInLeft {
+  from {
+    opacity: 0;
+    transform: translateX(-30px) rotate(-5deg);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0) rotate(0deg);
+  }
+}
+
+.polaroid-frame {
+  background: #fefef8;
+  padding: 20px 20px 30px 20px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.15);
+  border-radius: 4px;
+  transform: rotate(-3deg);
+  transition: all 0.4s ease;
+  position: relative;
+}
+
+.polaroid-frame:hover {
+  transform: rotate(0deg) translateY(-10px) scale(1.05);
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.25);
+}
+
+.photo-wrapper {
+  width: 100%;
+  height: 320px;
+  background: #dcdce7;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  border-radius: 4px;
+}
+
+.profile-photo {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.4s ease;
+}
+
+.polaroid-frame:hover .profile-photo {
+  transform: scale(1.1);
+}
+
+.photo-caption {
+  margin-top: 15px;
+  text-align: center;
+}
+
+.caption-text {
+  font-size: 26px;
+  color: #2d4a5e;
+  font-family: 'Animal Title', 'Animal Crossing', sans-serif;
+  font-weight: 600;
+}
+
+/* Decorative Tape */
+.decorative-tape {
+  position: absolute;
+  width: 100px;
+  height: 30px;
+  background: rgba(90, 122, 143, 0.6);
+  border-left: 2px dashed rgba(45, 74, 94, 0.3);
+  border-right: 2px dashed rgba(45, 74, 94, 0.3);
+  z-index: 5;
+  opacity: 0.7;
+}
+
+.tape-1 {
+  top: -15px;
+  left: 50%;
+  transform: translateX(-50%) rotate(2deg);
+}
+
+.tape-2 {
+  bottom: 40px;
+  left: -20px;
+  transform: rotate(-45deg);
+}
+
+/* Info Section */
+.info-section {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+  animation: slideInRight 0.8s ease-out;
+  justify-content: center;
+}
+
+@keyframes slideInRight {
+  from {
+    opacity: 0;
+    transform: translateX(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+.header-with-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 15px;
+  margin-bottom: 10px;
+}
+
+.about-title {
+  font-size: 56px;
+  margin: 0;
+  color: #2d4a5e;
+  font-family: 'Animal Title', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  text-shadow: 2px 2px 4px rgba(45, 74, 94, 0.1);
+}
+
+.title-emoji {
+  font-size: 42px;
+  animation: twinkle 2s ease-in-out infinite;
+}
+
+@keyframes twinkle {
+  0%, 100% {
+    opacity: 1;
+    transform: scale(1) rotate(0deg);
+  }
+  50% {
+    opacity: 0.6;
+    transform: scale(1.2) rotate(15deg);
+  }
+}
+
+.bio-text {
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+}
+
+.intro-paragraph {
+  font-size: 17px;
+  color: #4a5f70;
+  line-height: 1.8;
+  margin: 0 0 25px 0;
+  padding: 20px;
+  background: rgba(255, 255, 255, 0.7);
+  border-radius: 15px;
+  border-left: 4px solid #5a7a8f;
+  text-align: left;
+}
+
+/* Social Links */
+.social-links-container {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  background: rgba(255, 255, 255, 0.8);
+  border: 2px solid #5a7a8f;
+  border-radius: 50px;
+  padding: 12px 20px;
+  box-shadow: 0 4px 12px rgba(45, 74, 94, 0.15);
+  flex-wrap: wrap;
+}
+
+.social-link {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  text-decoration: none;
+  color: #3d5467;
+  font-size: 15px;
+  font-weight: 500;
+  transition: all 0.2s ease;
+  padding: 6px 12px;
+  border-radius: 12px;
+  font-family: 'Animal Crossing', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+}
+
+.social-link:hover {
+  color: #2d4a5e;
+  background: rgba(90, 122, 143, 0.2);
+}
+
+.social-icon {
+  width: 24px;
+  height: 24px;
+  color: #3d5467;
+  flex-shrink: 0;
+}
+
+.social-link:hover .social-icon {
+  color: #2d4a5e;
+}
+
+
+/* Info Cards */
+.info-cards {
+  display: flex;
+  gap: 15px;
+  flex-wrap: wrap;
+}
+
+.info-card {
+  flex: 1;
+  min-width: 200px;
+  background: #fefef8;
+  border: 2px solid #d4a574;
+  border-radius: 20px;
+  padding: 20px;
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 12px rgba(177, 146, 112, 0.15);
+}
+
+.info-card:hover {
+  transform: translateY(-5px) rotate(1deg);
+  box-shadow: 0 8px 20px rgba(177, 146, 112, 0.3);
+  border-color: #b19270;
+}
+
+.card-icon {
+  font-size: 32px;
+  flex-shrink: 0;
+  animation: bounce 2s ease-in-out infinite;
+}
+
+.info-card:nth-child(2) .card-icon {
+  animation-delay: 0.2s;
+}
+
+.info-card:nth-child(3) .card-icon {
+  animation-delay: 0.4s;
+}
+
+@keyframes bounce {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-5px);
+  }
+}
+
+.card-content h3 {
+  margin: 0 0 5px 0;
+  font-size: 16px;
+  color: #4a5f70;
+  font-weight: 700;
+}
+
+.card-content p {
+  margin: 0;
+  font-size: 13px;
+  color: #a67c52;
+  line-height: 1.5;
+}
+
+/* Fun Facts Section */
+.fun-facts {
+  background: rgba(255, 235, 205, 0.4);
+  padding: 25px;
+  border-radius: 15px;
+  border: 2px dashed #d4a574;
+}
+
+.section-title {
+  font-size: 24px;
+  margin: 0 0 15px 0;
+  color: #8b5a3c;
+  font-family: 'Animal Title', 'Animal Crossing', sans-serif;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.star-icon {
+  width: 24px;
+  height: 24px;
+  object-fit: contain;
+  animation: spin 3s linear infinite;
+}
+
+@keyframes spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.facts-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.facts-list li {
+  font-size: 15px;
+  color: #8b6f47;
+  padding-left: 30px;
+  position: relative;
+  line-height: 1.6;
+}
+
+.facts-list li::before {
+  content: '🌸';
+  position: absolute;
+  left: 0;
+  font-size: 16px;
+}
+
+/* Interests Section */
+.interests-section {
+  background: rgba(220, 220, 231, 0.3);
+  padding: 25px;
+  border-radius: 15px;
+  border: 2px solid #d4a574;
+}
+
+.interest-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.interest-tag {
+  background: #ff9b85;
+  color: white;
+  padding: 10px 18px;
+  border-radius: 20px;
+  font-size: 13px;
+  font-weight: 600;
+  transition: all 0.3s ease;
+  box-shadow: 0 3px 8px rgba(255, 155, 133, 0.3);
+  cursor: default;
+}
+
+.interest-tag:hover {
+  background: #ff8c6f;
+  transform: translateY(-3px) scale(1.05);
+  box-shadow: 0 5px 15px rgba(255, 155, 133, 0.5);
+}
+
+/* Floating Decorations */
+.floating-leaf {
+  position: absolute;
+  font-size: 28px;
+  opacity: 0.4;
+  pointer-events: none;
+  animation: float 4s ease-in-out infinite;
+}
+
+.leaf-1 {
+  top: 10%;
+  left: 5%;
+  animation-delay: 0s;
+}
+
+.leaf-2 {
+  top: 70%;
+  right: 8%;
+  animation-delay: 1s;
+}
+
+.leaf-3 {
+  bottom: 15%;
+  left: 10%;
+  animation-delay: 2s;
+  font-size: 24px;
+}
+
+@keyframes float {
+  0%, 100% {
+    transform: translateY(0) rotate(0deg);
+  }
+  33% {
+    transform: translateY(-15px) rotate(5deg);
+  }
+  66% {
+    transform: translateY(-8px) rotate(-5deg);
+  }
+}
+
+/* Responsive Design */
+@media (max-width: 900px) {
+  .scrapbook-page {
+    flex-direction: column;
+    padding: 30px;
+  }
+
+  .photo-section {
+    width: 100%;
+    max-width: 320px;
+    margin: 0 auto;
+  }
+
+  .about-title {
+    font-size: 42px;
+  }
+
+  .info-cards {
+    flex-direction: column;
+  }
+
+  .info-card {
+    min-width: unset;
+  }
+}

@@ -1,0 +1,195 @@
+.clubs-app {
+  height: 100%;
+  background: #dcdce7;
+  overflow-y: auto;
+  padding: 40px;
+}
+
+.notebook-container {
+  max-width: 800px;
+  margin: 0 auto;
+  background: #fff;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.1);
+  border-radius: 8px;
+  position: relative;
+}
+
+.notebook-header {
+  background: linear-gradient(135deg, #5a7a8f 0%, #3d5467 100%);
+  padding: 30px 40px;
+  border-radius: 8px 8px 0 0;
+  position: relative;
+}
+
+.notebook-title {
+  margin: 0;
+  color: #fff;
+  font-size: 42px;
+  font-family: 'Animal Title', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+}
+
+.notebook-rings {
+  position: absolute;
+  top: -10px;
+  left: 40px;
+  display: flex;
+  gap: 80px;
+}
+
+.ring {
+  width: 20px;
+  height: 20px;
+  background: #fff;
+  border: 3px solid #2d4a5e;
+  border-radius: 50%;
+  box-shadow: inset 0 2px 4px rgba(0, 0, 0, 0.2);
+}
+
+.notebook-pages {
+  padding: 40px;
+  background:
+    repeating-linear-gradient(
+      transparent,
+      transparent 31px,
+      #e8e3da 31px,
+      #e8e3da 32px
+    );
+  min-height: 500px;
+  position: relative;
+}
+
+.notebook-pages::before {
+  content: '';
+  position: absolute;
+  left: 80px;
+  top: 0;
+  bottom: 0;
+  width: 2px;
+  background: #5a7a8f;
+}
+
+.notebook-entry {
+  margin-bottom: 40px;
+  padding-left: 105px;
+  position: relative;
+}
+
+.entry-icon {
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 85px;
+  height: 85px;
+  filter: drop-shadow(0 2px 4px rgba(0, 0, 0, 0.1));
+}
+
+.club-icon-img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.entry-content {
+  padding-left: 20px;
+}
+
+.entry-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  margin-bottom: 8px;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.club-name {
+  margin: 0;
+  color: #2d4a5e;
+  font-size: 24px;
+  font-family: 'Animal Title', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  line-height: 32px;
+}
+
+.club-period {
+  color: #3d5467;
+  font-size: 14px;
+  font-weight: 600;
+  font-family: 'Animal Crossing', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  background: #e8eef3;
+  padding: 4px 12px;
+  border-radius: 12px;
+  border: 1px solid #5a7a8f;
+}
+
+.club-role {
+  color: #5a7a8f;
+  font-size: 16px;
+  font-weight: 600;
+  margin-bottom: 12px;
+  font-family: 'Animal Crossing', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+}
+
+.club-description {
+  color: #4a5f70;
+  font-size: 15px;
+  line-height: 32px;
+  margin: 0;
+  font-family: 'Animal Crossing', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+}
+
+.entry-divider {
+  margin-top: 30px;
+  height: 1px;
+  background: linear-gradient(to right, transparent, #5a7a8f 20%, #5a7a8f 80%, transparent);
+}
+
+.notebook-footer {
+  padding: 20px 40px;
+  background: #fff;
+  border-radius: 0 0 8px 8px;
+  border-top: 2px dashed #5a7a8f;
+}
+
+.page-lines {
+  height: 40px;
+  background:
+    repeating-linear-gradient(
+      transparent,
+      transparent 31px,
+      #e8e3da 31px,
+      #e8e3da 32px
+    );
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .clubs-app {
+    padding: 20px;
+  }
+
+  .notebook-header {
+    padding: 20px 30px;
+  }
+
+  .notebook-title {
+    font-size: 32px;
+  }
+
+  .notebook-pages {
+    padding: 30px 20px;
+  }
+
+  .notebook-entry {
+    padding-left: 70px;
+  }
+
+  .entry-icon {
+    width: 65px;
+    height: 65px;
+  }
+
+  .club-name {
+    font-size: 20px;
+  }
+}

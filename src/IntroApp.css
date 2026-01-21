@@ -1,0 +1,54 @@
+@import './fonts.css';
+
+.intro-app {
+  padding: 40px;
+  height: 100%;
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+  background: #fdf8e3;
+  overflow: hidden !important;
+  padding-top: 60px;
+  position: relative;
+}
+
+.intro-content {
+  text-align: center;
+}
+
+.intro-content h1 {
+  font-size: 32px;
+  font-weight: 700;
+  color: #b19270;
+  margin: 0;
+  font-family: 'Animal Crossing', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  line-height: 1.5;
+}
+
+.cursor {
+  animation: blink 0.7s infinite;
+  margin-left: 2px;
+  display: inline-block;
+  line-height: 0;
+  vertical-align: middle;
+  font-size: 32px;
+}
+
+@keyframes blink {
+  0%, 49% {
+    opacity: 1;
+  }
+  50%, 100% {
+    opacity: 0;
+  }
+}
+
+.intro-image {
+  position: absolute;
+  bottom: -20px;
+  right: -30px;
+  width: 180px;
+  height: auto;
+  pointer-events: none;
+  z-index: 10;
+}

@@ -1,0 +1,36 @@
+@import './fonts.css';
+
+.tomnook-app {
+  padding: 40px;
+  height: 100%;
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+  background: #dcdce7;
+  overflow: hidden !important;
+  padding-top: 60px;
+  position: relative;
+}
+
+.tomnook-content {
+  text-align: center;
+}
+
+.tomnook-content h1 {
+  font-size: 32px;
+  font-weight: 700;
+  color: #2d4a5e;
+  margin: 0;
+  font-family: 'Animal Crossing', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  line-height: 1.5;
+}
+
+.tomnook-image {
+  position: absolute;
+  bottom: -20px;
+  left: -30px;
+  width: 180px;
+  height: auto;
+  pointer-events: none;
+  z-index: 10;
+}

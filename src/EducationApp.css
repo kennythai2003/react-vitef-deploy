@@ -1,0 +1,256 @@
+@import './fonts.css';
+
+.education-app {
+  padding: 40px;
+  min-height: 100%;
+  background: #dcdce7;
+  font-family: 'Animal Crossing', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  position: relative;
+  overflow: hidden;
+}
+
+
+.edu-header {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.edu-header h2 {
+  margin: 0;
+  font-size: 48px;
+  font-weight: 700;
+  color: #2d4a5e;
+  margin-bottom: 8px;
+  font-family: 'Animal Title', 'Animal Crossing', sans-serif;
+}
+
+.edu-header p {
+  margin: 0;
+  color: #3d5467;
+  font-size: 18px;
+  opacity: 0.8;
+}
+
+.degrees-container {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 30px;
+  margin-bottom: 60px;
+  position: relative;
+  min-height: 380px;
+}
+
+.degree-card {
+  background: rgba(255, 255, 255, 0.8);
+  border-radius: 30px;
+  padding: 30px;
+  border: 3px solid #5a7a8f;
+  box-shadow: 0 8px 24px rgba(45, 74, 94, 0.3);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  transition: all 0.3s ease;
+  animation: fadeInUp 0.6s ease-out;
+  position: relative;
+  max-width: 320px;
+}
+
+.degree-card:nth-child(1) {
+  animation-delay: 0s;
+  transform: rotate(-3deg) translateY(20px);
+  z-index: 3;
+}
+
+.degree-card:nth-child(2) {
+  animation-delay: 0.2s;
+  transform: rotate(2deg) translateY(-10px) scale(1.1);
+  z-index: 4;
+}
+
+.degree-card:nth-child(3) {
+  animation-delay: 0.4s;
+  transform: rotate(-2deg) translateY(30px);
+  z-index: 2;
+}
+
+.degree-card:hover {
+  transform: rotate(0deg) translateY(-10px) scale(1.05) !important;
+  box-shadow: 0 16px 40px rgba(45, 74, 94, 0.5);
+  z-index: 10 !important;
+}
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px) rotate(0deg);
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+.degree-badge {
+  width: 200px;
+  height: 200px;
+  background: transparent;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 10px;
+  box-shadow: none;
+  transition: transform 0.3s ease;
+  margin-bottom: 20px;
+}
+
+.degree-badge.no-logo {
+  padding: 0;
+}
+
+.school-icon {
+  font-size: 60px;
+}
+
+.degree-card:hover .degree-badge {
+  transform: scale(1.1) rotate(5deg);
+  background: transparent;
+  box-shadow: none;
+}
+
+.degree-badge img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.degree-details {
+  width: 100%;
+}
+
+.degree-details h3 {
+  margin: 0 0 10px 0;
+  font-size: 17px;
+  font-weight: 700;
+  color: #2d4a5e;
+}
+
+.degree-details h4 {
+  margin: 0 0 20px 0;
+  font-size: 16px;
+  font-weight: 600;
+  color: #3d5467;
+}
+
+.degree-meta {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.period,
+.gpa {
+  background: #5a7a8f;
+  color: #ffffff;
+  padding: 6px 16px;
+  border-radius: 20px;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.coursework-achievements {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 30px;
+  animation: fadeInUp 0.6s ease-out 0.6s backwards;
+  position: relative;
+}
+
+.coursework-section {
+  background: rgba(255, 255, 255, 0.7);
+  border-radius: 25px;
+  padding: 30px;
+  border: 3px solid #5a7a8f;
+  box-shadow: 0 4px 16px rgba(45, 74, 94, 0.2);
+  transition: all 0.3s ease;
+  transform: rotate(-1deg);
+}
+
+.achievements-section {
+  background: rgba(255, 255, 255, 0.7);
+  border-radius: 25px;
+  padding: 30px;
+  border: 3px solid #5a7a8f;
+  box-shadow: 0 4px 16px rgba(45, 74, 94, 0.2);
+  transition: all 0.3s ease;
+  transform: rotate(2deg);
+}
+
+.coursework-section:hover {
+  transform: rotate(0deg) translateY(-5px);
+  box-shadow: 0 8px 24px rgba(45, 74, 94, 0.3);
+}
+
+.achievements-section:hover {
+  transform: rotate(0deg) translateY(-5px);
+  box-shadow: 0 8px 24px rgba(45, 74, 94, 0.3);
+}
+
+.coursework-section h3,
+.achievements-section h3 {
+  margin: 0 0 20px 0;
+  font-size: 22px;
+  font-weight: 700;
+  color: #2d4a5e;
+  text-align: center;
+}
+
+.course-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 12px;
+}
+
+.course-item {
+  background: #ffffff;
+  color: #2d4a5e;
+  padding: 10px 15px;
+  border-radius: 15px;
+  font-size: 14px;
+  font-weight: 600;
+  border: 2px solid #5a7a8f;
+  text-align: center;
+  transition: all 0.2s ease;
+}
+
+.course-item:hover {
+  background: #5a7a8f;
+  color: #ffffff;
+  transform: scale(1.05);
+}
+
+.achievements-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.achievements-list li {
+  color: #3d5467;
+  padding: 12px 0;
+  padding-left: 35px;
+  position: relative;
+  font-size: 15px;
+  line-height: 1.6;
+}
+
+.achievements-list li::before {
+  content: '•';
+  position: absolute;
+  left: 0;
+  font-size: 20px;
+  color: #5a7a8f;
+}
+
